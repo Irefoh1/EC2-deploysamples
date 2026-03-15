@@ -8,7 +8,7 @@ Assuming you are inside your AWS Management Console, go to the EC2 section. Befo
 -  Rule 2:  HTTP   | Port 80  | Source: 0.0.0.0/0 (Anywhere)
 
 Port 80 is the default for web servers.
-![Sec-Group Image](images/ec2-1.PNG)
+![Sec-Group Image](images/ec2-1.png)
 
 ### Launch instance and install apache
 Now proceed to launch your instance. A t3 micro will do the job perfectly. You could choose Amazon Linux or Ubuntu as the Amazon Machine Image.
@@ -21,7 +21,7 @@ sudo dnf install -y httpd
 That's it. Apache starts automatically after installation. Open your browser and go to:
 `http://<your-ec2-public-ip>`
 Use reference from image to copy your public ip
-![Sec-Group Image](images/ec2-2.PNG)
+![Sec-Group Image](images/ec2-2.png)
 You should see the default apache page
 
 ## Replace with Your Own Website
@@ -32,7 +32,7 @@ Place what is inside index.html of this repo in here
 Save and exit.
 Now, go back to your url and refresh, and you'll see your application working.
 This is how your webpage will look like
-![Sec-Group Image](images/ec2-3.PNG) 
+![Sec-Group Image](images/ec2-3.png) 
 
 ### Useful Commands
 sudo systemctl status httpd
