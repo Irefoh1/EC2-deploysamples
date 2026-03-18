@@ -35,7 +35,30 @@ This is how your webpage will look like
 ![Sec-Group Image](images/ec2-3.png) 
 
 ### Useful Commands
-sudo systemctl status httpd
-sudo systemctl restart httpd
-sudo systemctl stop httpd
-sudo systemctl start httpd
+- sudo systemctl status httpd
+- sudo systemctl restart httpd
+- sudo systemctl stop httpd
+- sudo systemctl start httpd
+
+## Launch using Nginx
+After ssh, run the following commands to install Nginx
+```
+sudo dnf update -y
+sudo dnf install -y nginx
+```
+### Start and enable nginx
+```
+sudo systemctl start nginx
+sudo systemctl enable nginx
+```
+Confirm that it works 
+
+### Replace with your website
+Use this command `sudo vim /usr/share/nginx/html/index.html` to get to the index.html file and replace the default nginx page with the index.html file on this repo
+
+Check your public ip and it has magically updated
+### Useful commands
+- sudo systemctl status nginx
+- sudo systemctl restart nginx
+- sudo systemctl stop nginx
+- sudo nginx -t
